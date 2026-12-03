@@ -33,3 +33,6 @@ Download the latest version directly from the official website:
 ## 💬 Feedback & Feature Requests
 
 Have an idea for a future update or found a bug? Feel free to open an **[Issue](../../issues)** in this repository!
+
+<img width="1045" height="594" alt="img-publiée" src="https://github.com/user-attachments/assets/f63b768c-50ed-46d1-bc54-bbfff6421f09" />
+
